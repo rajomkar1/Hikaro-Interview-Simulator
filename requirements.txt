@@ -1,0 +1,12 @@
+PyAudioWPatch>=0.2.12.7
+mss>=9.0.2
+pynput>=1.7.7
+psutil>=6.1.0
+websockets>=12.0
+python-dotenv>=1.0.0
+PyQt6>=6.7.0
+pywinauto>=0.6.9
+Pillow>=10.0.0
+pytesseract>=0.3.10
+cryptography>=42.0.0
+numpy>=1.24

@@ -1,0 +1,27 @@
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+
+# Secrets and local settings (never commit)
+.env
+listener_server/.env
+practice_context.json
+answer_cache.json
+trainer/*.sqlite3
+trainer/*.sqlite3-*
+trainer/storage.key
+*.key
+*.pem
+
+# Session data (audio, screenshots, logs)
+sessions/
+/data/
+*.enc
+*.gz
+
+# Build output
+build/
+dist/
+*.exe
