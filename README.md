@@ -305,7 +305,7 @@ Released under the [MIT License](LICENSE).
 
 **Omkar Raj**
 
-- GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-- LinkedIn: [your LinkedIn profile](https://www.linkedin.com/in/YOUR_LINKEDIN)
+- GitHub: [@rajomkar1](https://github.com/rajomkar1)
+- LinkedIn: [Omkar Raj](https://www.linkedin.com/in/omkar-raj-06a670230)
 
 If this project helped you, consider giving it a ⭐.
