@@ -33,7 +33,7 @@ class ConnectionReuseTests(unittest.TestCase):
     def test_requests_reuse_one_open_connection(self):
         import answer.net as net
         net._pool.clear()
-        with patch.object(net, 'LOOPBACK', set()), patch.dict(os.environ, {'HTTPS_PROXY': '', 'https_proxy': '', 'HTTP_PROXY': '', 'http_proxy': ''}):
+        with patch.object(net, 'LOOPBACK', set()), patch.dict(os.environ, {'NET_POOL': 'true', 'HTTPS_PROXY': '', 'https_proxy': '', 'HTTP_PROXY': '', 'http_proxy': ''}):
             for _ in range(5):
                 with net.urlopen_retry(lambda: urllib.request.Request(self.url + '/json', data=b'{}', method='POST'), timeout=5) as r:
                     self.assertEqual(json.loads(r.read()), {'ok': True})
@@ -47,7 +47,7 @@ class ConnectionReuseTests(unittest.TestCase):
     def test_loopback_server_uses_plain_requests(self):
         import answer.net as net
         self.assertFalse(net._use_pool('http://127.0.0.1:8765/answer/stream'))
-        with patch.dict(os.environ, {'HTTPS_PROXY': '', 'https_proxy': '', 'HTTP_PROXY': '', 'http_proxy': ''}):
+        with patch.dict(os.environ, {'NET_POOL': 'true', 'HTTPS_PROXY': '', 'https_proxy': '', 'HTTP_PROXY': '', 'http_proxy': ''}):
             self.assertTrue(net._use_pool('https://ai.example-center.in/answer/stream'))
 
     def test_sdk_connections_stay_open_between_questions(self):
